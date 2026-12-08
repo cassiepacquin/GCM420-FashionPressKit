@@ -157,7 +157,7 @@ main {
     color: var(--red);
     z-index: -1;
     top: -30px;
-    left: -10px;
+    left: 0px;
 }
 
 .red-accent {
@@ -178,10 +178,9 @@ main {
 .footer-nav,
 .top-nav {
     display: flex;
-    justify-content: flex-start;
+    justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 5px;
     margin-bottom: var(--spacing-small);
 }
 
@@ -191,7 +190,7 @@ main {
     position: sticky;
     top: 0;
     z-index: 1000;
-    padding: 10px 10px;
+    padding: 10px;
 }
 
 .footer-nav a,
@@ -221,6 +220,12 @@ main {
 
 /* hero image */
 
+.header-logo, 
+.footer-logo {
+    width: 70%;
+    height: auto; 
+}
+
 .image-container {
     display: grid;
     width: 100%;
@@ -245,7 +250,7 @@ main {
     align-self: end;
     justify-self: start;
     z-index: 1;
-    padding: 0 15px 6px;
+    padding-left: 15px;
     color: var(--white);
     font-size: clamp(42px, 6vw, 60px);
     text-decoration: underline;
@@ -308,7 +313,7 @@ main {
 
 .ticket-headline-top {
     grid-column: 1;
-    grid-row: 1 / 2;
+    grid-row: 3 / 4;
     font-family: var(--font-heading);
     font-style: italic;
     font-size: clamp(30px, 6vw, 40px);
@@ -319,7 +324,7 @@ main {
 
 .ticket-headline-bottom {
     grid-column: 1;
-    grid-row: 3 / 4;
+    grid-row: 1 / 2;
     font-family: var(--font-heading);
     font-style: italic;
     font-size: clamp(30px, 6vw, 40px);
@@ -338,7 +343,7 @@ main {
 
 .ticket-price-bottom {
     grid-column: 1;
-    grid-row: 1 / 2;
+    grid-row: 3 / 4;
     font-family: var(--font-heading);
     font-size: 50px;
     padding: 10px;
@@ -348,7 +353,7 @@ main {
 
 .ticket-price-top {
     grid-column: 1;
-    grid-row: 3 / 4;
+    grid-row: 1 / 2;
     font-family: var(--font-heading);
     font-size: 50px;
     padding: 10px;
@@ -386,7 +391,7 @@ main {
     height: 100%;
     min-height: 0;
     object-fit: cover;
-    object-position: center; 
+    object-position: center;
 }
 
 .artist-text {
@@ -598,10 +603,12 @@ main {
 
     .image-container {
         aspect-ratio: 16 / 9;
+        height: 300px;
     }
 
     .grid-image {
         object-position: 50% 25%;
+        height: 300px;
     }
 
     .cta {
@@ -616,18 +623,29 @@ main {
         grid-template-columns: repeat(4, minmax(0, 1fr));
         grid-template-rows: auto;
     }
+    .ticket-headline-top {
+        grid-column: 1;
+        grid-row: 1 / 2;
+        font-family: var(--font-heading);
+        font-style: italic;
+        font-size: 30px;
+        color: var(--white);
+        line-height: 0.9;
+        padding: 20px 10px;
+    }
 
-    .ticket-headline-top, 
     .ticket-headline-bottom {
-        font-size: clamp(30px, 3vw, 40px);
+        font-size: 30px;
     }
-
-    .ticket-description {
-        font-size: 16px;
-    }
-
-    .ticket-price {
-        font-size: 38px;
+    
+    .ticket-price-top {
+        grid-column: 1;
+        grid-row: 3 / 4;
+        font-family: var(--font-heading);
+        font-size: 50px;
+        padding: 10px;
+        color: white;
+        align-self: end;
     }
 
     .section-title-designer {
@@ -717,7 +735,7 @@ main {
 
     .header-logo,
     .footer-logo {
-        width: 80%;
+        width: 70%;
         height: auto;
     }
 
@@ -768,19 +786,31 @@ main {
         height: 350px;
     }
 
-    .ticket-headline {
-        font-size: clamp(28px, 3vw, 45px);
-        padding: 20px 20px 10px;
+    .ticket-headline-top {
+        grid-column: 1;
+        grid-row: 1 / 2;
+        font-family: var(--font-heading);
+        font-style: italic;
+        font-size: clamp(30px, 6vw, 40px);
+        color: var(--white);
+        line-height: 0.9;
+        padding: 20px 10px;
     }
+    
+    .ticket-price-top {
+        grid-column: 1;
+        grid-row: 3 / 4;
+        font-family: var(--font-heading);
+        font-size: 50px;
+        padding: 10px;
+        color: white;
+        align-self: end;
+    }
+    
 
     .ticket-description {
         font-size: 16px;
         padding: 10px 20px;
-    }
-
-    .ticket-price {
-        font-size: 48px;
-        padding: var(--spacing-medium);
     }
 
     .designer-collection {
