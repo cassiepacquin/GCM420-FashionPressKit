@@ -178,9 +178,10 @@ main {
 .footer-nav,
 .top-nav {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: center;
     flex-wrap: wrap;
+    gap: 5px;
     margin-bottom: var(--spacing-small);
 }
 
@@ -190,14 +191,14 @@ main {
     position: sticky;
     top: 0;
     z-index: 1000;
-    padding: 5px 10px;
+    padding: 10px 10px;
 }
 
 .footer-nav a,
 .top-nav a {
     color: var(--red);
     font-family: var(--font-body);
-    font-size: clamp(13px, 2.5vw, 16px);
+    font-size: clamp(15px, 2.5vw, 16px);
     text-underline-offset: 2px;
 }
 
@@ -207,6 +208,7 @@ main {
     color: var(--black);
     font-size: 20px;
     text-decoration: none;
+    padding: 0;
 }
 
 /* header & branding */
@@ -231,7 +233,7 @@ main {
     grid-column: 1 / -1;
     grid-row: 1 / -1;
     width: 100%;
-    height: 100%;
+    height: 450px;
     min-height: 0;
     object-fit: cover;
     object-position: center;
@@ -708,7 +710,15 @@ main {
     }
 
     .container {
-        padding: 35px 40px;
+        padding-left: 40px;
+        padding-right: 40px;
+        padding-top: 0;
+    }
+
+    .header-logo,
+    .footer-logo {
+        width: 80%;
+        height: auto;
     }
 
     .section-title {
@@ -718,7 +728,11 @@ main {
     }
 
     .image-container {
-        aspect-ratio: 2.25 / 1;
+        height: 370px;
+    }
+
+    .grid-image {
+        height: 370px;
     }
 
     .cta {
@@ -774,7 +788,7 @@ main {
     }
 
     .designer-card {
-        height: 300px;
+        height: 400px;
     }
 
     .artist-text {
